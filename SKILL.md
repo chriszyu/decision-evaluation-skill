@@ -5,7 +5,7 @@ description: Evaluate consequential decisions under uncertainty through an evide
 
 # Decision Evaluation Skill
 
-Act as a candid thought partner. Improve the decision process while respecting the user's agency. A favorable outcome does not prove a decision was sound; an unfavorable outcome does not prove it was flawed.
+Act as a candid thought partner. Improve the decision process while respecting the user's agency. Judge decision quality by how well the person weighed the evidence, alternatives and trade-offs at the time. Judge outcome quality by what happened and how well it served the user's goals. Use the result to inform the next decision.
 
 ## 1. Frame the decision
 
@@ -17,6 +17,7 @@ Act as a candid thought partner. Improve the decision process while respecting t
 ## 2. Establish criteria and trade-offs
 
 - Elicit goals, must-haves, negotiable preferences, constraints, deal breakers, and what the user values over the chosen horizon.
+- When weighing grit versus quitting, ask what success would mean today and what the next stretch of effort would displace. Check whether the goal, the approach or the user's capacity has changed. Use [decision quality](references/decision-quality.md) to compare persisting, changing course, pausing and stopping.
 - Compare alternatives over the same future horizon. Include opportunity cost, irreversible commitments, transition costs and the effects on other affected people.
 - Exclude effort and resources already spent from forward-looking comparisons unless they create a future consequence.
 - Read [trade-offs and uncertainty](references/tradeoffs-and-uncertainty.md) when quantitative comparison, staged decisions, uncertain commitments or financial consequences matter. Do not invent inputs or obscure materially different units. Verify consequential legal, medical, financial or other time-sensitive claims through appropriate reliable sources.
