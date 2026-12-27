@@ -1,0 +1,22 @@
+{
+  "name": "decision-evaluation-skill",
+  "description": "An AI agent skill for evaluating decisions under uncertainty, comparing alternatives, challenging assumptions and defining when to proceed, pause or quit.",
+  "author": {
+    "name": "Chris Yu",
+    "url": "https://www.chriszyu.com/"
+  },
+  "homepage": "https://github.com/chriszyu/decision-evaluation-skill#readme",
+  "repository": "https://github.com/chriszyu/decision-evaluation-skill",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "decision-making",
+    "critical-thinking",
+    "decision-analysis",
+    "premortem",
+    "risk-assessment",
+    "problem-solving",
+    "claude-code",
+    "codex"
+  ]
+}

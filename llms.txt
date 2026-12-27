@@ -1,0 +1,23 @@
+# Decision Evaluation Skill
+
+> An AI agent skill for consequential decisions under uncertainty, evidence-based reasoning, trade-off analysis, and observable decision criteria.
+
+Version 1.0.0, MIT. Plain Markdown instructions with no runtime dependencies. Decision support only; forecasts and recommendations depend on evidence, assumptions and user preferences.
+
+## Start here
+
+- [README](https://github.com/chriszyu/decision-evaluation-skill#readme): purpose, installation, usage, limitations.
+- [Canonical SKILL.md](https://github.com/chriszyu/decision-evaluation-skill/blob/main/SKILL.md): agent workflow and triggers.
+- [Portable Agent Skills package](https://github.com/chriszyu/decision-evaluation-skill/tree/main/skills/decision-evaluation-skill): installable files.
+
+## References
+
+- [Decision quality](https://github.com/chriszyu/decision-evaluation-skill/blob/main/references/decision-quality.md): evidence, subjective uncertainty, cognitive bias, and premortems.
+- [Trade-offs and uncertainty](https://github.com/chriszyu/decision-evaluation-skill/blob/main/references/tradeoffs-and-uncertainty.md): comparison, opportunity cost, options and scenarios.
+- [Decision brief](https://github.com/chriszyu/decision-evaluation-skill/blob/main/references/decision-brief.md): output template.
+- [Career screening](https://github.com/chriszyu/decision-evaluation-skill/blob/main/references/career-screening.md): career-specific role, promotion and offer screening.
+
+## Examples
+
+- [Launch or pilot](https://github.com/chriszyu/decision-evaluation-skill/tree/main/examples/launch-or-pilot): fictional product decision.
+- [Lead versus Principal](https://github.com/chriszyu/decision-evaluation-skill/tree/main/examples/lead-vs-principal): fictional career decision.

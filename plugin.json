@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "decision-evaluation-skill",
+  "description": "An AI agent skill for evaluating decisions under uncertainty, comparing alternatives, challenging assumptions and defining when to proceed, pause or quit.",
+  "author": {
+    "name": "Chris Yu",
+    "url": "https://www.chriszyu.com/"
+  },
+  "homepage": "https://github.com/chriszyu/decision-evaluation-skill#readme",
+  "repository": "https://github.com/chriszyu/decision-evaluation-skill",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "decision-making",
+    "critical-thinking",
+    "decision-analysis",
+    "premortem",
+    "risk-assessment",
+    "problem-solving",
+    "claude-code",
+    "codex"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Decision Evaluation Skill",
+        "shortDescription": "Evaluate decisions under uncertainty",
+        "longDescription": "An AI agent skill for evaluating decisions under uncertainty, comparing alternatives, challenging assumptions and defining when to proceed, pause or quit.",
+        "developerName": "Chris Yu",
+        "category": "Productivity",
+        "capabilities": [
+          "Decision analysis",
+          "Trade-off and risk assessment",
+          "Decision criteria and contingency planning"
+        ],
+        "websiteURL": "https://github.com/chriszyu/decision-evaluation-skill#readme",
+        "defaultPrompt": [
+          "Help me evaluate this decision and challenge my assumptions.",
+          "Should I proceed, pause, or stop this project?",
+          "Compare my alternatives and define decision criteria."
+        ]
+      }
+    }
+  }
+}
