@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "decision-evaluation-skill",
+  "name": "eval-my-thinking",
   "description": "An AI agent skill for evaluating decisions under uncertainty, comparing alternatives, challenging assumptions and defining when to proceed, pause or quit.",
   "author": {
     "name": "Chris Yu",

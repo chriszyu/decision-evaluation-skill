@@ -1,5 +1,5 @@
 ---
-name: decision-evaluation-skill
+name: eval-my-thinking
 description: Evaluate consequential decisions under uncertainty through an evidence-based, candid thought-partner interview. Use when someone needs to decide between alternatives, stay or quit, launch or delay, accept an offer, allocate resources, or reassess a commitment; when emotions, competing priorities, incomplete evidence, opportunity cost, or potential regret complicate the choice; or when a user requests a decision matrix, premortem, probabilistic reasoning, stopping criteria, or decision-quality review. Produce a practical decision brief and observable conditions for revisiting it.
 ---
 
