@@ -4,7 +4,7 @@ import argparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEST = ROOT / "skills/decision-evaluation-skill"
+DEST = ROOT / "skills/eval-my-thinking"
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

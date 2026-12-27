@@ -1,35 +1,57 @@
 # Decision Evaluation Skill
 
-An AI agent skill for evaluating decisions under uncertainty, comparing alternatives, challenging assumptions and defining when to proceed, pause or quit.
+An AI agent skill for making clearer decisions with incomplete information.
 
-For anyone making a consequential personal, product, business or career decision, especially when uncertainty, competing priorities, incomplete evidence or emotion complicate the choice.
+## Why this exists
 
-## Problem
+Most hard decisions have to be made without the full picture. Two things usually get in the way of evaluating them clearly:
 
-A persuasive explanation can make a weak decision feel justified. An AI assistant can reinforce a recent emotion, accept an unsupported premise, or present a confident score despite incomplete evidence. Decision Evaluation Skill guides the conversation toward better evidence, a wider set of alternatives, and concrete conditions for changing course.
+1. **Judging the decision by the outcome.** A good decision can still turn out badly, and a sloppy one can get lucky. Stepping back from outcome quality lets you focus on decision quality—whether your reasoning holds up given what you can actually know right now.
+2. **Not knowing when to keep going or walk away.** It's hard to tell whether a goal is still worth pursuing through a rough patch, or whether circumstances have changed enough that it's no longer meaningful to continue.
 
-## What Decision Evaluation Skill can do
+This skill structures the conversation around those two lenses. Instead of validating a hunch or generating a fake confidence score, it helps you examine how you're deciding, test your assumptions, and set concrete conditions for when to stay the course or change direction.
 
-- **Frame a choice:** clarify the real decision, time horizon, constraints, alternatives and what would change your mind.
-- **Evaluate trade-offs:** compare future costs, upside, opportunity cost and reversibility; use a decision matrix, scenario analysis or expected value when the evidence supports it.
-- **Challenge assumptions:** distinguish observations from inferences, test subjective forecasts, surface cognitive biases and present the strongest credible counterargument.
-- **Plan for uncertainty:** use premortems, backcasting, time-bounded experiments and stopping criteria to reduce downside and preserve options.
-- **Produce a decision brief:** a provisional recommendation, findings table, dated checkpoints, contingency plan and evidence that would reverse the recommendation.
+## How it works
 
-## How to install
+### Decision quality vs. outcome quality
 
-The root [SKILL.md](SKILL.md) is canonical. The portable [Agent Skills package](skills/decision-evaluation-skill/) is generated from it. The [portable plugin manifest](plugin.json) and [Claude Code manifest](.claude-plugin/plugin.json) describe the same implementation. Check your agent's support before installing; inspect the skill first.
+**Decision quality** is about how well you reasoned with what you could know at the time. **Outcome quality** is about how things turned out afterward.
+
+Say you run a small pilot for a new feature and users struggle to set it up. The pilot didn't fail—it caught a real problem before a wider launch. Separating the two keeps you from misjudging a good bet just because the result wasn't what you hoped for.
+
+### Keep going vs. walk away
+
+A goal can still matter even when chasing it costs too much, and a rough week can make a worthwhile goal feel pointless. When you're deciding whether to persist, pivot, pause, or stop, the skill walks through three checks:
+
+- **Meaning:** If this worked tomorrow, would you still want the result?
+- **Feasibility:** What evidence suggests another attempt could work, and what would you do differently?
+- **Opportunity cost:** Knowing what you know today, would you invest the next month here—and what are you giving up to do it?
+
+### What you get
+
+At the end of a session, you get a short decision brief covering:
+
+- Your best next step and the strongest argument against it
+- What's known vs. what's assumed, plus viable alternatives
+- Future trade-offs, costs, and downside on the same time horizon
+- Observable checkpoints and dates that tell you when to revisit or reverse the call
+
+For the full mechanics, see the [decision brief template](references/decision-brief.md), [decision quality guide](references/decision-quality.md), [trade-offs and uncertainty](references/tradeoffs-and-uncertainty.md), and [career screening guide](references/career-screening.md).
+
+## Install
+
+Plain Markdown—no runtime code, API keys, or network calls.
 
 Ask a compatible agent:
 
 ```text
-Install decision-evaluation-skill from https://github.com/chriszyu/decision-evaluation-skill
+Install eval-my-thinking from https://github.com/chriszyu/decision-evaluation-skill
 ```
 
-Or, with the Skills CLI installed or available via npm:
+Or install via the Skills CLI:
 
 ```sh
-npx skills add chriszyu/decision-evaluation-skill --skill decision-evaluation-skill --global --yes
+npx skills add chriszyu/decision-evaluation-skill --skill eval-my-thinking --global --yes
 ```
 
 For a local Codex skill directory:
@@ -37,77 +59,40 @@ For a local Codex skill directory:
 ```sh
 git clone https://github.com/chriszyu/decision-evaluation-skill.git
 cd decision-evaluation-skill
-skill_dir="${CODEX_HOME:-$HOME/.codex}/skills/decision-evaluation-skill"
+skill_dir="${CODEX_HOME:-$HOME/.codex}/skills/eval-my-thinking"
 mkdir -p "$skill_dir"
-cp -R skills/decision-evaluation-skill/. "$skill_dir/"
+cp -R skills/eval-my-thinking/. "$skill_dir/"
 ```
 
-The skill is plain Markdown and requires no runtime code, API keys, plugins or network access to reason with supplied context. A host can use its own tools to verify current information. Python 3 is needed only to maintain the duplicated package.
+The root [SKILL.md](SKILL.md) is the source of truth; the [Agent Skills package](skills/eval-my-thinking/), [portable plugin manifest](plugin.json), and [Claude Code manifest](.claude-plugin/plugin.json) are generated from it.
 
-## How to use it
+## Usage
+
+Invoke the skill directly with `/eval-my-thinking` (or `$eval-my-thinking` in Codex):
 
 ```text
-Use decision-evaluation-skill to help me think through a consequential
-decision. Ask focused questions, challenge my assumptions, compare the
-alternatives, and produce a decision brief with observable criteria for
-proceeding or changing course.
+/eval-my-thinking Should we launch this product now, delay it, or run a limited pilot?
 ```
 
-Try questions such as:
+More example prompts:
 
-- "Should we launch this product now, delay it, or run a limited pilot?"
-- "Should I accept a new job or stay in my current role?"
-- "Is it time to stop investing in this project?"
-- "Help me compare two options without overreacting to a recent setback."
+- `/eval-my-thinking Should I accept a new job or stay in my current role?`
+- `/eval-my-thinking Is it time to stop investing in this project?`
+- `/eval-my-thinking Help me compare two options without overreacting to a recent setback.`
 
-Provide the goal, alternatives, stakes, deadlines and constraints you know. The agent should use those details first and ask only questions that could materially improve the decision.
-
-## How to evaluate a decision
-
-### Decision quality vs. outcome quality
-
-**Decision quality** asks whether you made a reasonable choice given what you could have known at the time. **Outcome quality** asks how well the result served your goals and what it cost.
-
-Suppose you test a new feature with a small group and customers struggle to set it up. The pilot exposed a problem before a wider launch. To judge the decision to run it, weigh the risk of a broad rollout against the cost of waiting. To decide what to do next, look at where customers got stuck.
-
-### Grit vs. quit
-
-A goal can still matter even when pursuing it costs too much. A rough week can also make a worthwhile goal feel empty. Before deciding whether to persist, change course, pause or stop, ask three questions.
-
-- **Meaning:** If you succeeded tomorrow, what would that make possible? Do you still want it?
-- **Feasibility:** What evidence suggests another attempt could work? What would you try differently?
-- **Opportunity cost:** Knowing what you know today, would you invest the next month in this pursuit? What would you give up?
-
-The [decision quality guide](references/decision-quality.md) shows how to use these questions to choose a next step and decide when to revisit it.
+Share whatever context you already have—the goal, options, stakes, and deadlines—so the agent skips filler questions and focuses on what would actually change the decision.
 
 ## Examples
 
-| Use case | What it demonstrates |
+| Example | What it shows |
 | --- | --- |
-| [Launch or pilot](examples/launch-or-pilot/README.md) | Evidence gaps, a bounded experiment, success and stopping criteria, and conditions for scaling. |
-| [Lead versus Principal](examples/lead-vs-principal/README.md) | Career decision making, title versus scope, and a filter for deciding whether to pursue interviews. |
+| [Launch or pilot](examples/launch-or-pilot/README.md) | Working around evidence gaps with a bounded experiment and clear stopping criteria. |
+| [Lead versus Principal](examples/lead-vs-principal/README.md) | Weighing title vs. scope and deciding whether to pursue interviews. |
 
 Both examples are fictional.
 
-## Output
-
-| Output | Purpose |
-| --- | --- |
-| Recommendation and counterargument | Identify the best next action and the strongest reason to reconsider. |
-| Evidence and alternatives | Separate what is known from assumptions and identify feasible paths. |
-| Trade-offs and uncertainty | Compare future consequences, costs, upside and risk on a consistent horizon. |
-| States and dates | Define observable decision checkpoints, change-of-course criteria and contingency actions. |
-
-Explore the [decision brief template](references/decision-brief.md), [decision quality guide](references/decision-quality.md), [trade-offs and uncertainty](references/tradeoffs-and-uncertainty.md), and [career screening guide](references/career-screening.md).
-
-## Limitations and privacy
-
-The skill supports judgment under uncertainty. It cannot guarantee outcomes, infer another person's motives reliably, or replace qualified financial, tax, legal, medical or other professional advice. It does not provide a scientifically validated decision-quality score. Verify consequential or current information.
-
-The instructions contain no telemetry or automatic external actions. Do not provide sensitive information you do not want your agent host to process; local and hosted agents have different privacy policies. Do not publish private cases or confidential information.
-
 ## Maintenance and license
 
-Version 1.0.0. Root instructions and references are the source of truth; use `python3 scripts/sync_skill.py` to regenerate the portable package and `python3 scripts/sync_skill.py --check` to verify parity. Independently maintained by [Chris Yu](https://www.chriszyu.com/).
+Version 1.0.0. Maintained by [Chris Yu](https://www.chriszyu.com/). Run `python3 scripts/sync_skill.py` to regenerate the portable package from the root files, and `python3 scripts/sync_skill.py --check` to verify parity.
 
-The original instructions, examples and code are released under the [MIT License](LICENSE). Read the [decision quality guide](references/decision-quality.md) for conceptual inspiration from Annie Duke's *Thinking in Bets* and *Quit*. No affiliation is implied.
+Released under the [MIT License](LICENSE). Inspired by Annie Duke's *Thinking in Bets* and *Quit* (see the [decision quality guide](references/decision-quality.md)).

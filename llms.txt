@@ -8,7 +8,7 @@ Version 1.0.0, MIT. Plain Markdown instructions with no runtime dependencies. De
 
 - [README](https://github.com/chriszyu/decision-evaluation-skill#readme): purpose, installation, usage, limitations.
 - [Canonical SKILL.md](https://github.com/chriszyu/decision-evaluation-skill/blob/main/SKILL.md): agent workflow and triggers.
-- [Portable Agent Skills package](https://github.com/chriszyu/decision-evaluation-skill/tree/main/skills/decision-evaluation-skill): installable files.
+- [Portable Agent Skills package](https://github.com/chriszyu/decision-evaluation-skill/tree/main/skills/eval-my-thinking): installable files.
 
 ## References
 

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Decision Evaluation Skill"
-  short_description: "Evaluate decisions under uncertainty"
-  default_prompt: "Use $decision-evaluation-skill to evaluate a consequential decision and challenge my assumptions."
