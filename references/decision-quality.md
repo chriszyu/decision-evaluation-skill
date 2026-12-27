@@ -2,6 +2,26 @@
 
 Use this reference when a decision is emotionally charged, the consequences are substantial, or the user asks whether their reasoning is sound.
 
+## Decision quality vs. outcome quality
+
+**Decision quality** asks whether the choice was reasonable given what the person knew or could reasonably have learned at the time. Did they consider credible alternatives, weigh the risks and choose in line with their priorities?
+
+**Outcome quality** asks what actually happened. Did the result serve the goal, at what cost, and for whom? A careful choice can turn out badly. A reckless bet can pay off.
+
+For example, a team runs a small pilot to catch costly problems before launch. Customers struggle with setup. The pilot achieved its purpose by revealing a problem early. To assess the decision, ask whether the team had good reasons to run a pilot given the cost of delay and the risk of a broad launch. Use what the customers struggled with to decide what to fix and retest.
+
+## Grit vs. quit
+
+A meaningful goal can still cost too much to pursue. A difficult week can also make a worthwhile goal feel empty. Ask what changed before recommending a course of action.
+
+1. **Meaning.** If you succeeded tomorrow, what would that make possible? Would you still want it if nobody knew you had achieved it? Consider the value of the work itself, including learning, relationships and commitments to others.
+2. **Feasibility.** What evidence suggests another attempt could work? What would you try differently? Distinguish a temporary setback from a persistent obstacle.
+3. **Opportunity cost.** Starting today with what you know now, would you invest the next month in this pursuit? What would you give up? Account for existing obligations and the costs of leaving.
+
+Persist when the goal still matters and the next effort has a credible payoff at an acceptable cost. Change the approach when another route serves the same purpose better. Pause when rest or a specific piece of evidence could change the choice. Stop when the remaining benefits no longer justify the costs, even if the original goal still matters.
+
+For example, someone signs up for a marathon to spend more time with friends. The training plan leaves them running alone most weekends. If friendship is the main draw, a weekly group run may serve that goal better. If finishing the marathon also matters, try a revised schedule for two weeks and review whether it allows time with friends and enough recovery.
+
 ## Interview in rounds
 
 Choose questions based on what is already known. Avoid dumping the whole list unless the user asks for a questionnaire.

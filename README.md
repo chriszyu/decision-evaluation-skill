@@ -62,6 +62,24 @@ Try questions such as:
 
 Provide the goal, alternatives, stakes, deadlines and constraints you know. The agent should use those details first and ask only questions that could materially improve the decision.
 
+## How to evaluate a decision
+
+### Decision quality vs. outcome quality
+
+**Decision quality** asks whether you made a reasonable choice given what you could have known at the time. **Outcome quality** asks how well the result served your goals and what it cost.
+
+Suppose you test a new feature with a small group and customers struggle to set it up. The pilot exposed a problem before a wider launch. To judge the decision to run it, weigh the risk of a broad rollout against the cost of waiting. To decide what to do next, look at where customers got stuck.
+
+### Grit vs. quit
+
+A goal can still matter even when pursuing it costs too much. A rough week can also make a worthwhile goal feel empty. Before deciding whether to persist, change course, pause or stop, ask three questions.
+
+- **Meaning:** If you succeeded tomorrow, what would that make possible? Do you still want it?
+- **Feasibility:** What evidence suggests another attempt could work? What would you try differently?
+- **Opportunity cost:** Knowing what you know today, would you invest the next month in this pursuit? What would you give up?
+
+The [decision quality guide](references/decision-quality.md) shows how to use these questions to choose a next step and decide when to revisit it.
+
 ## Examples
 
 | Use case | What it demonstrates |
